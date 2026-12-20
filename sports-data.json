@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:06:54.463Z",
+  "generatedAt": "2026-12-20T23:56:00.271Z",
   "teams": [
     {
       "name": "Diamondbacks",
@@ -16,16 +16,16 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
       "record": "4-9",
       "lastText": "W 39–38 vs Eagles",
-      "nextText": "vs Jets • Sun, Dec 20 • 2:05 PM",
-      "liveText": ""
+      "nextText": "at Saints • Sun, Dec 27 • 11:00 AM",
+      "liveText": "0–0 vs Jets • 5:58 - 4th"
     },
     {
       "name": "Suns",
       "abbr": "PHX",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-      "record": "13-14",
-      "lastText": "W 119–113 at Bucks",
-      "nextText": "at Grizzlies • Sun, Dec 20 • 2:00 PM",
+      "record": "14-14",
+      "lastText": "W 105–96 at Grizzlies",
+      "nextText": "at Timberwolves • Mon, Dec 21 • 6:00 PM",
       "liveText": ""
     },
     {
