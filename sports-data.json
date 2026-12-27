@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:44:07.669Z",
+  "generatedAt": "2026-12-27T23:18:03.451Z",
   "teams": [
     {
       "name": "Diamondbacks",
@@ -14,10 +14,10 @@
       "name": "Cardinals",
       "abbr": "ARI",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-      "record": "4-10",
-      "lastText": "L 14–35 vs Jets",
+      "record": "4-11",
+      "lastText": "L 16–41 at Saints",
       "nextText": "vs Raiders • Sun, Jan 3 • 2:05 PM",
-      "liveText": "16–21 at Saints • Halftime"
+      "liveText": ""
     },
     {
       "name": "Suns",
